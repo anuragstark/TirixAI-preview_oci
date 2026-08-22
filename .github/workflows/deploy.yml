@@ -1,0 +1,112 @@
+name: Deploy to OCI Object Storage
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    name: Upload static site
+    runs-on: ubuntu-latest
+
+    env:
+      OCI_CLI_USER: ${{ secrets.OCI_CLI_USER }}
+      OCI_CLI_TENANCY: ${{ secrets.OCI_CLI_TENANCY }}
+      OCI_CLI_FINGERPRINT: ${{ secrets.OCI_CLI_FINGERPRINT }}
+      OCI_CLI_KEY_CONTENT: ${{ secrets.OCI_CLI_KEY_CONTENT }}
+      OCI_CLI_REGION: ${{ secrets.OCI_CLI_REGION }}
+      OCI_NAMESPACE: ${{ secrets.OCI_NAMESPACE }}
+      OCI_BUCKET_NAME: ${{ secrets.OCI_BUCKET_NAME }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install OCI CLI
+        run: python -m pip install --upgrade oci-cli
+
+      - name: Check required secrets
+        run: |
+          test -n "$OCI_CLI_USER"
+          test -n "$OCI_CLI_TENANCY"
+          test -n "$OCI_CLI_FINGERPRINT"
+          test -n "$OCI_CLI_KEY_CONTENT"
+          test -n "$OCI_CLI_REGION"
+          test -n "$OCI_NAMESPACE"
+          test -n "$OCI_BUCKET_NAME"
+
+      - name: Configure OCI CLI
+        run: |
+          mkdir -p "$HOME/.oci"
+          printf '%s\n' "$OCI_CLI_KEY_CONTENT" > "$HOME/.oci/oci_api_key.pem"
+          chmod 600 "$HOME/.oci/oci_api_key.pem"
+          cat > "$HOME/.oci/config" <<EOF
+          [DEFAULT]
+          user=$OCI_CLI_USER
+          fingerprint=$OCI_CLI_FINGERPRINT
+          tenancy=$OCI_CLI_TENANCY
+          region=$OCI_CLI_REGION
+          key_file=$HOME/.oci/oci_api_key.pem
+          EOF
+          chmod 600 "$HOME/.oci/config"
+
+      - name: Validate required files
+        run: |
+          test -f index.html
+          test -f styles.css
+          test -f app.js
+          test -f assets/tirix-logo.png
+
+      - name: Upload HTML
+        run: |
+          oci os object put \
+            --namespace-name "$OCI_NAMESPACE" \
+            --bucket-name "$OCI_BUCKET_NAME" \
+            --name index.html \
+            --file index.html \
+            --content-type "text/html; charset=utf-8" \
+            --cache-control "no-cache, max-age=0" \
+            --force
+
+      - name: Upload CSS
+        run: |
+          oci os object put \
+            --namespace-name "$OCI_NAMESPACE" \
+            --bucket-name "$OCI_BUCKET_NAME" \
+            --name styles.css \
+            --file styles.css \
+            --content-type "text/css; charset=utf-8" \
+            --cache-control "no-cache, max-age=0" \
+            --force
+
+      - name: Upload JavaScript
+        run: |
+          oci os object put \
+            --namespace-name "$OCI_NAMESPACE" \
+            --bucket-name "$OCI_BUCKET_NAME" \
+            --name app.js \
+            --file app.js \
+            --content-type "application/javascript; charset=utf-8" \
+            --cache-control "no-cache, max-age=0" \
+            --force
+
+      - name: Upload assets
+        run: |
+          oci os object put \
+            --namespace-name "$OCI_NAMESPACE" \
+            --bucket-name "$OCI_BUCKET_NAME" \
+            --name assets/tirix-logo.png \
+            --file assets/tirix-logo.png \
+            --content-type "image/png" \
+            --cache-control "public, max-age=86400" \
+            --force

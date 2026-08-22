@@ -65,3 +65,27 @@ page
 timestamp
 game_score
 ```
+
+## GitHub Actions Deployment
+
+The workflow at `.github/workflows/deploy.yml` deploys this static site to OCI Object Storage whenever `main` is pushed.
+
+Create these GitHub repository secrets:
+
+```text
+OCI_CLI_USER
+OCI_CLI_TENANCY
+OCI_CLI_FINGERPRINT
+OCI_CLI_KEY_CONTENT
+OCI_CLI_REGION
+OCI_NAMESPACE
+OCI_BUCKET_NAME
+```
+
+For this OCI tenancy, the Object Storage namespace discovered locally was:
+
+```text
+bmvjqmwdyz77
+```
+
+Use `OCI_CLI_KEY_CONTENT` for the private API key content only. Do not commit `.oci/config` or `.pem` files.

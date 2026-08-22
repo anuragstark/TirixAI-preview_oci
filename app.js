@@ -61,6 +61,8 @@ const waitlistForm = document.querySelector("#waitlist-form");
 const waitlistMessage = document.querySelector("#waitlist-message");
 const emailInput = document.querySelector("#email");
 const waitlistSubmit = waitlistForm.querySelector('button[type="submit"]');
+const shareButton = document.querySelector("#share-site");
+const siteUrl = "https://tirixai.com/";
 const waitlistEndpoint = "https://script.google.com/macros/s/AKfycbzZFZDLJkXxcVTo9DiqxyBzlMAtO3afRNlpSOOcx8crYWnY-NxeLde7lxgdGcwuKTcF/exec";
 
 let score = 0;
@@ -161,6 +163,29 @@ routeButtons.forEach((button) => {
 });
 
 startButton.addEventListener("click", startGame);
+
+shareButton.addEventListener("click", async () => {
+  const shareData = {
+    title: "Tirix AI",
+    text: "Tirix AI is a self-healing AI platform for routing, RAG, drift detection, and enterprise teams.",
+    url: siteUrl,
+  };
+
+  try {
+    if (navigator.share) {
+      await navigator.share(shareData);
+      return;
+    }
+
+    await navigator.clipboard.writeText(siteUrl);
+    shareButton.textContent = "Copied";
+    window.setTimeout(() => {
+      shareButton.textContent = "Share";
+    }, 1800);
+  } catch (error) {
+    shareButton.textContent = "Share";
+  }
+});
 
 function loadWaitlistState() {
   const savedEmail = localStorage.getItem("tirix-waitlist-email");
