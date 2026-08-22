@@ -63,6 +63,7 @@ const emailInput = document.querySelector("#email");
 const waitlistSubmit = waitlistForm.querySelector('button[type="submit"]');
 const shareButton = document.querySelector("#share-site");
 const siteUrl = "https://tirixai.com/";
+const shareUrl = "https://tirixai.com/launch";
 const waitlistEndpoint = "https://script.google.com/macros/s/AKfycbzZFZDLJkXxcVTo9DiqxyBzlMAtO3afRNlpSOOcx8crYWnY-NxeLde7lxgdGcwuKTcF/exec";
 
 let score = 0;
@@ -167,7 +168,7 @@ startButton.addEventListener("click", startGame);
 shareButton.addEventListener("click", async () => {
   const shareData = {
     title: "Tirix AI",
-    url: siteUrl,
+    url: shareUrl,
   };
 
   try {
@@ -176,7 +177,7 @@ shareButton.addEventListener("click", async () => {
       return;
     }
 
-    await navigator.clipboard.writeText(siteUrl);
+    await navigator.clipboard.writeText(shareUrl);
     shareButton.textContent = "Copied";
     window.setTimeout(() => {
       shareButton.textContent = "Share";
