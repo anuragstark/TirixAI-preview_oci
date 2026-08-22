@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tirix AI early access preview with launch status, product preview, waitlist, and a playable AI routing game."
+    />
+    <title>Tirix AI | Launch Preview</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar" aria-label="Site header">
+        <a class="brand-mark" href="#top" aria-label="Tirix AI home">
+          <img src="assets/tirix-logo.png" alt="Tirix" />
+          <span>AI</span>
+        </a>
+        <nav class="topnav" aria-label="Main navigation">
+          <a href="#preview">Preview</a>
+          <a href="#game">Play</a>
+          <a href="#waitlist">Waitlist</a>
+        </nav>
+        <a class="status-pill" href="#waitlist">
+          <span aria-hidden="true"></span>
+          Early access soon
+        </a>
+      </header>
+
+      <main id="top">
+        <section class="hero-section" aria-labelledby="hero-title">
+          <div class="hero-media" aria-hidden="true">
+            <img src="assets/tirix-logo.png" alt="" />
+          </div>
+
+          <div class="hero-copy">
+            <p class="eyebrow">Tirix AI is preparing for launch</p>
+            <h1 id="hero-title">The AI workspace is warming up.</h1>
+            <p class="hero-text">
+              A multi-provider AI platform for smart model routing, document Q&A,
+              cost analytics, prompts, workspaces, and enterprise controls.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-action" href="#game">Play while waiting</a>
+              <a class="secondary-action" href="#preview">View launch status</a>
+            </div>
+          </div>
+
+          <aside class="launch-panel" aria-label="Launch readiness">
+            <div class="launch-header">
+              <span>Launch readiness</span>
+              <strong>78%</strong>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <span></span>
+            </div>
+            <ul class="launch-list">
+              <li><span class="done"></span>Core chat and routing</li>
+              <li><span class="done"></span>Document intelligence</li>
+              <li><span class="active"></span>Analytics polish</li>
+              <li><span></span>Public launch checks</li>
+            </ul>
+          </aside>
+        </section>
+
+        <section class="metrics-band" aria-label="Tirix platform highlights">
+          <div>
+            <strong>9+</strong>
+            <span>AI providers</span>
+          </div>
+          <div>
+            <strong>RAG</strong>
+            <span>Document Q&A</span>
+          </div>
+          <div>
+            <strong>99.9%</strong>
+            <span>Target uptime</span>
+          </div>
+          <div>
+            <strong>BYOK</strong>
+            <span>Bring your keys</span>
+          </div>
+        </section>
+
+        <section id="preview" class="preview-section" aria-labelledby="preview-title">
+          <div class="section-heading">
+            <p class="eyebrow">What is coming</p>
+            <h2 id="preview-title">A production-ready AI control room.</h2>
+          </div>
+
+          <div class="preview-grid">
+            <article class="feature-card">
+              <div class="feature-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M6 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 16h7.5a3.5 3.5 0 0 0 0-7H7.5a3.5 3.5 0 0 1 0-7H15"/></svg>
+              </div>
+              <h3>Smart model routing</h3>
+              <p>Auto, cost, performance, and fallback strategies across OpenAI, Anthropic, Gemini, Bedrock, Vertex, and more.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon amber" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
+              </div>
+              <h3>Document intelligence</h3>
+              <p>Upload knowledge files, retrieve source-backed answers, and keep notes from useful AI responses.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon green" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-9"/></svg>
+              </div>
+              <h3>Usage visibility</h3>
+              <p>Track tokens, latency, cost, provider health, workspaces, and team activity from one dashboard.</p>
+            </article>
+          </div>
+
+          <div class="dashboard-preview" aria-label="Tirix dashboard preview">
+            <div class="preview-sidebar">
+              <span></span>
+              <button class="selected">Dashboard</button>
+              <button>Chat</button>
+              <button>Documents</button>
+              <button>Prompts</button>
+              <button>Usage</button>
+            </div>
+            <div class="preview-main">
+              <div class="preview-toolbar">
+                <div>
+                  <p>Provider health</p>
+                  <strong>All systems readying</strong>
+                </div>
+                <span>Preview mode</span>
+              </div>
+              <div class="provider-row">
+                <span>OpenAI</span>
+                <span>Anthropic</span>
+                <span>Gemini</span>
+                <span>Bedrock</span>
+              </div>
+              <div class="chart-lines" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="game" class="game-section" aria-labelledby="game-title">
+          <div class="section-heading compact">
+            <p class="eyebrow">While you wait</p>
+            <h2 id="game-title">Route the prompt.</h2>
+            <p>
+              Pick the best route for each request before the timer runs out.
+              It is a tiny preview of how Tirix thinks about AI traffic.
+            </p>
+          </div>
+
+          <div class="game-board">
+            <div class="game-hud" aria-live="polite">
+              <div>
+                <span>Score</span>
+                <strong id="score">0</strong>
+              </div>
+              <div>
+                <span>Streak</span>
+                <strong id="streak">0</strong>
+              </div>
+              <div>
+                <span>Time</span>
+                <strong id="timer">45</strong>
+              </div>
+            </div>
+
+            <div class="prompt-card" id="prompt-card">
+              <span id="prompt-type">Ready</span>
+              <p id="prompt-text">Press Start to route your first request.</p>
+            </div>
+
+            <div class="route-buttons" aria-label="Route options">
+              <button data-route="cost">Cost</button>
+              <button data-route="performance">Performance</button>
+              <button data-route="rag">RAG</button>
+              <button data-route="fallback">Fallback</button>
+            </div>
+
+            <div class="game-footer">
+              <button id="start-game" class="primary-action" type="button">Start game</button>
+              <p id="game-message">Correct routes add 10 points. Fast streaks add bonus points.</p>
+            </div>
+          </div>
+        </section>
+
+        <section id="waitlist" class="waitlist-section" aria-labelledby="waitlist-title">
+          <div class="waitlist-copy">
+            <p class="eyebrow">Get notified</p>
+            <h2 id="waitlist-title">Join the early access list.</h2>
+            <p>
+              Leave your email and we will add you to the Tirix early access
+              list.
+            </p>
+          </div>
+          <form class="waitlist-form" id="waitlist-form">
+            <label for="email">Email address</label>
+            <div class="input-row">
+              <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
+              <button type="submit">Join waitlist</button>
+            </div>
+            <p id="waitlist-message" role="status">We will only use this for Tirix launch updates.</p>
+          </form>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>Tirix AI preview</span>
+        <a href="#top">Back to top</a>
+      </footer>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
