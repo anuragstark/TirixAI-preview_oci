@@ -16,4 +16,3 @@ Tirix is still being built, so this site is here for early visitors, launch upda
 This is only the preview website.
 
 The full Tirix AI product is in active development.
-s

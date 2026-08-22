@@ -66,6 +66,7 @@ jobs:
           test -f styles.css
           test -f app.js
           test -f assets/tirix-logo.png
+          test -f assets/social-card.png
 
       - name: Upload HTML
         run: |
@@ -107,6 +108,14 @@ jobs:
             --bucket-name "$OCI_BUCKET_NAME" \
             --name assets/tirix-logo.png \
             --file assets/tirix-logo.png \
+            --content-type "image/png" \
+            --cache-control "public, max-age=86400" \
+            --force
+          oci os object put \
+            --namespace-name "$OCI_NAMESPACE" \
+            --bucket-name "$OCI_BUCKET_NAME" \
+            --name assets/social-card.png \
+            --file assets/social-card.png \
             --content-type "image/png" \
             --cache-control "public, max-age=86400" \
             --force
