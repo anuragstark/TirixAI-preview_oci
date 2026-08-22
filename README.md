@@ -23,6 +23,19 @@ index.html
 
 as the index document.
 
+Current OCI bucket:
+
+```text
+Namespace: bmvjqmwdyz77
+Bucket: tirixai-preview
+Region: ap-mumbai-1
+Storage tier: Standard
+Public access: ObjectReadWithoutList
+Bucket scope: REGION
+```
+
+This is intended to stay within OCI Always Free Object Storage limits. Keep the bucket small and avoid adding large videos, builds, logs, or backups.
+
 ### OCI Free VM with Nginx
 
 Copy this folder to the server, for example:
