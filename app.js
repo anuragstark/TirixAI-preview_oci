@@ -1,51 +1,51 @@
 const prompts = [
   {
-    type: "Budget task",
-    text: "Summarize a short internal update for 200 teammates.",
+    type: "Cost pressure",
+    text: "A team sends 1,200 simple summary requests. Premium models would burn budget fast.",
     route: "cost",
-    reason: "Cost route is best for simple, high-volume work.",
+    reason: "Cost route keeps lightweight, high-volume work on cheaper providers first.",
   },
   {
-    type: "Deep answer",
-    text: "Analyze a legal policy draft and explain the risk clearly.",
-    route: "performance",
-    reason: "Performance route is best for complex reasoning.",
-  },
-  {
-    type: "Knowledge request",
-    text: "Answer a question using an uploaded contract and cite sources.",
+    type: "Document question",
+    text: "A user asks for the refund clause from an uploaded 40-page contract and needs sources.",
     route: "rag",
-    reason: "RAG route retrieves document context first.",
+    reason: "RAG retrieves workspace documents before answering with evidence.",
   },
   {
     type: "Provider outage",
-    text: "The primary model is down. Keep the chat experience alive.",
+    text: "The primary provider starts returning 5xx errors during a live customer workflow.",
     route: "fallback",
-    reason: "Fallback route keeps requests moving during outages.",
+    reason: "Fallback moves traffic to the next healthy provider and protects the user flow.",
   },
   {
-    type: "Fast brainstorm",
-    text: "Generate ten campaign names for a small product launch.",
-    route: "cost",
-    reason: "Cost route handles lightweight creative work efficiently.",
+    type: "Drift detected",
+    text: "Evidently reports drift score 0.34. The threshold for action is 0.30.",
+    route: "retrain",
+    reason: "Retrain triggers the self-healing path when drift crosses the threshold.",
   },
   {
-    type: "Executive brief",
-    text: "Compare three vendors and recommend the strongest option.",
-    route: "performance",
-    reason: "Performance route is better for careful comparison.",
+    type: "Sensitive request",
+    text: "An enterprise workspace sends financial data through BYOK and needs traceability.",
+    route: "audit",
+    reason: "Audit preserves tenant, model, provider, and usage records for compliance.",
   },
   {
-    type: "Document search",
-    text: "Find the refund clause in a 40-page PDF.",
+    type: "Noisy tenant",
+    text: "One tenant starts exhausting shared provider limits and could affect everyone else.",
+    route: "audit",
+    reason: "Audit and tenant controls reveal the noisy tenant and protect shared capacity.",
+  },
+  {
+    type: "Latency spike",
+    text: "A model gets slow in one region. The request should continue with minimal delay.",
+    route: "fallback",
+    reason: "Fallback prioritizes resilience when a provider degrades.",
+  },
+  {
+    type: "Knowledge refresh",
+    text: "A new policy document lands in the workspace and must become searchable.",
     route: "rag",
-    reason: "RAG route grounds the answer in uploaded files.",
-  },
-  {
-    type: "Reliability check",
-    text: "A provider is slow in one region. Continue with minimal delay.",
-    route: "fallback",
-    reason: "Fallback route prioritizes resilience.",
+    reason: "RAG handles ingestion, embedding, indexing, and retrieval.",
   },
 ];
 
@@ -100,9 +100,9 @@ function endGame() {
     button.classList.remove("correct", "wrong");
   });
   startButton.textContent = "Play again";
-  messageEl.textContent = `Final score: ${score}. ${score >= 90 ? "Launch operator material." : "Warm up again and beat it."}`;
+  messageEl.textContent = `Final score: ${score}. ${score >= 90 ? "You kept the platform healthy. Join early access below." : "Run the loop again and protect the pipeline."}`;
   promptTypeEl.textContent = "Round complete";
-  promptTextEl.textContent = "Tirix kept the queue moving. Nice routing.";
+  promptTextEl.textContent = "Tirix routed, retrieved, observed, and healed the AI pipeline.";
 }
 
 function startGame() {
@@ -111,7 +111,7 @@ function startGame() {
   timeLeft = 45;
   gameActive = true;
   startButton.textContent = "Restart";
-  messageEl.textContent = "Choose the best route for each incoming request.";
+  messageEl.textContent = "Choose the right operator move for each production signal.";
   shufflePrompts();
   updateHud();
   setGamePrompt();
@@ -167,7 +167,7 @@ function loadWaitlistState() {
   if (!savedEmail) return;
 
   emailInput.value = savedEmail;
-  waitlistMessage.textContent = `This browser remembers ${savedEmail}. Submit again if it is missing from the sheet.`;
+  waitlistMessage.textContent = `You're already on the Tirix early access list with ${savedEmail}.`;
 }
 
 waitlistForm.addEventListener("submit", async (event) => {

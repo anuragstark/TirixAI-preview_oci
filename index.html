@@ -5,9 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Tirix AI early access preview with launch status, product preview, waitlist, and a playable AI routing game."
+      content="Tirix AI is a self-healing enterprise AI platform with multi-provider routing, hybrid RAG, drift detection, retraining, observability, and secure team controls."
     />
+    <meta name="theme-color" content="#080a0f" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tirix AI | Self-Healing AI Platform" />
+    <meta
+      property="og:description"
+      content="A launch preview for Tirix AI: multi-provider LLM routing, enterprise RAG, drift detection, MLflow retraining, cost visibility, BYOK, and audit controls."
+    />
+    <meta property="og:image" content="assets/tirix-logo.png" />
+    <meta property="og:site_name" content="Tirix AI" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Tirix AI | Self-Healing AI Platform" />
+    <meta
+      name="twitter:description"
+      content="Tirix routes, retrieves, observes, and heals AI workflows for teams."
+    />
+    <meta name="twitter:image" content="assets/tirix-logo.png" />
     <title>Tirix AI | Launch Preview</title>
+    <link rel="icon" type="image/png" href="assets/tirix-logo.png" />
+    <link rel="apple-touch-icon" href="assets/tirix-logo.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -24,7 +42,8 @@
           <span>AI</span>
         </a>
         <nav class="topnav" aria-label="Main navigation">
-          <a href="#preview">Preview</a>
+          <a href="#loop">System</a>
+          <a href="#preview">Console</a>
           <a href="#game">Play</a>
           <a href="#waitlist">Waitlist</a>
         </nav>
@@ -41,58 +60,104 @@
           </div>
 
           <div class="hero-copy">
-            <p class="eyebrow">Tirix AI is preparing for launch</p>
-            <h1 id="hero-title">The AI workspace is warming up.</h1>
+            <p class="eyebrow">Self-healing AI platform preparing for launch</p>
+            <h1 id="hero-title">AI that routes, remembers, and repairs itself.</h1>
             <p class="hero-text">
-              A multi-provider AI platform for smart model routing, document Q&A,
-              cost analytics, prompts, workspaces, and enterprise controls.
+              Tirix combines a multi-provider LLM gateway, hybrid RAG,
+              drift detection, MLflow retraining, usage intelligence, and
+              enterprise controls in one operating layer.
             </p>
             <div class="hero-actions">
-              <a class="primary-action" href="#game">Play while waiting</a>
-              <a class="secondary-action" href="#preview">View launch status</a>
+              <a class="primary-action" href="#loop">See the system</a>
+              <a class="secondary-action" href="#game">Play launch operator</a>
             </div>
           </div>
 
-          <aside class="launch-panel" aria-label="Launch readiness">
+          <aside class="launch-panel launch-console" aria-label="Tirix launch console">
             <div class="launch-header">
-              <span>Launch readiness</span>
+              <span>Launch console</span>
               <strong>78%</strong>
             </div>
             <div class="progress-track" aria-hidden="true">
               <span></span>
             </div>
             <ul class="launch-list">
-              <li><span class="done"></span>Core chat and routing</li>
-              <li><span class="done"></span>Document intelligence</li>
-              <li><span class="active"></span>Analytics polish</li>
-              <li><span></span>Public launch checks</li>
+              <li><span class="done"></span>LLM gateway online</li>
+              <li><span class="done"></span>Hybrid RAG pipeline built</li>
+              <li><span class="active"></span>MLOps dashboard polish</li>
+              <li><span></span>Public beta access</li>
             </ul>
+            <div class="console-readouts">
+              <div><span>Drift score</span><strong>0.12</strong></div>
+              <div><span>Retrain at</span><strong>0.30</strong></div>
+              <div><span>Gateway</span><strong>Failover ready</strong></div>
+            </div>
           </aside>
         </section>
 
         <section class="metrics-band" aria-label="Tirix platform highlights">
           <div>
-            <strong>9+</strong>
-            <span>AI providers</span>
+            <strong>10</strong>
+            <span>Provider routes</span>
           </div>
           <div>
-            <strong>RAG</strong>
-            <span>Document Q&A</span>
+            <strong>Hybrid</strong>
+            <span>Dense + sparse RAG</span>
           </div>
           <div>
-            <strong>99.9%</strong>
-            <span>Target uptime</span>
+            <strong>6h</strong>
+            <span>Drift check cycle</span>
           </div>
           <div>
             <strong>BYOK</strong>
-            <span>Bring your keys</span>
+            <span>Tenant key control</span>
+          </div>
+        </section>
+
+        <section id="loop" class="loop-section" aria-labelledby="loop-title">
+          <div class="section-heading">
+            <p class="eyebrow">The self-healing loop</p>
+            <h2 id="loop-title">Tirix keeps the AI pipeline healthy.</h2>
+            <p>
+              Documents, models, provider health, cost, and quality signals all
+              feed one loop: retrieve the right context, route to the right
+              model, observe behavior, detect drift, and trigger retraining.
+            </p>
+          </div>
+
+          <div class="loop-rail" aria-label="Tirix self-healing workflow">
+            <article>
+              <span>01</span>
+              <h3>Ingest knowledge</h3>
+              <p>Upload PDFs, docs, and notes. Tirix extracts, chunks, embeds, and indexes them for workspace-scoped retrieval.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Retrieve context</h3>
+              <p>Hybrid dense and sparse search pulls the most relevant evidence before the model answers.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Route intelligently</h3>
+              <p>Cost, performance, fallback, and automatic strategies pick the best available provider for the request.</p>
+            </article>
+            <article>
+              <span>04</span>
+              <h3>Observe quality</h3>
+              <p>Latency, token spend, provider health, satisfaction, and hallucination flags become live operating signals.</p>
+            </article>
+            <article>
+              <span>05</span>
+              <h3>Heal drift</h3>
+              <p>Evidently checks behavior against reference data and MLflow records retraining runs when the system drifts.</p>
+            </article>
           </div>
         </section>
 
         <section id="preview" class="preview-section" aria-labelledby="preview-title">
           <div class="section-heading">
-            <p class="eyebrow">What is coming</p>
-            <h2 id="preview-title">A production-ready AI control room.</h2>
+            <p class="eyebrow">Launch preview</p>
+            <h2 id="preview-title">An enterprise AI control room.</h2>
           </div>
 
           <div class="preview-grid">
@@ -100,47 +165,59 @@
               <div class="feature-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M6 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM9 16h7.5a3.5 3.5 0 0 0 0-7H7.5a3.5 3.5 0 0 1 0-7H15"/></svg>
               </div>
-              <h3>Smart model routing</h3>
-              <p>Auto, cost, performance, and fallback strategies across OpenAI, Anthropic, Gemini, Bedrock, Vertex, and more.</p>
+              <h3>LLM gateway</h3>
+              <p>OpenAI-compatible routing across OpenAI, Anthropic, Gemini, Bedrock, Vertex, Groq, Mistral, DeepSeek, and Ollama.</p>
             </article>
             <article class="feature-card">
               <div class="feature-icon amber" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
               </div>
-              <h3>Document intelligence</h3>
-              <p>Upload knowledge files, retrieve source-backed answers, and keep notes from useful AI responses.</p>
+              <h3>Enterprise RAG</h3>
+              <p>Workspace-scoped document Q&A with chunking, embeddings, source recall, notes, and retrieval-aware answers.</p>
             </article>
             <article class="feature-card">
               <div class="feature-icon green" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 16v-5M12 16V8M16 16v-9"/></svg>
               </div>
-              <h3>Usage visibility</h3>
-              <p>Track tokens, latency, cost, provider health, workspaces, and team activity from one dashboard.</p>
+              <h3>Self-healing MLOps</h3>
+              <p>Scheduled drift checks, MLflow model tracking, retraining triggers, and operational alerts when quality changes.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon rose" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+              <h3>Enterprise security</h3>
+              <p>BYOK, workspace API keys, audit logs, role controls, SAML, SCIM, Cognito, custom domains, and white-labeling.</p>
             </article>
           </div>
 
           <div class="dashboard-preview" aria-label="Tirix dashboard preview">
             <div class="preview-sidebar">
               <span></span>
-              <button class="selected">Dashboard</button>
-              <button>Chat</button>
+              <button class="selected">MLOps</button>
+              <button>Gateway</button>
+              <button>RAG</button>
               <button>Documents</button>
-              <button>Prompts</button>
-              <button>Usage</button>
+              <button>Audit</button>
             </div>
             <div class="preview-main">
               <div class="preview-toolbar">
                 <div>
-                  <p>Provider health</p>
-                  <strong>All systems readying</strong>
+                  <p>System health</p>
+                  <strong>Self-healing loop armed</strong>
                 </div>
-                <span>Preview mode</span>
+                <span>Launch preview</span>
               </div>
               <div class="provider-row">
-                <span>OpenAI</span>
-                <span>Anthropic</span>
-                <span>Gemini</span>
-                <span>Bedrock</span>
+                <span>Drift 0.12</span>
+                <span>Retrain 0.30</span>
+                <span>Fallback ready</span>
+                <span>RAG indexed</span>
+              </div>
+              <div class="console-table" aria-label="Operating signals">
+                <div><span>Provider health</span><strong>9 active routes</strong></div>
+                <div><span>Cost control</span><strong>$0.00018 avg</strong></div>
+                <div><span>Quality monitor</span><strong>Hallucination flags tracked</strong></div>
               </div>
               <div class="chart-lines" aria-hidden="true">
                 <i></i><i></i><i></i><i></i><i></i>
@@ -152,10 +229,11 @@
         <section id="game" class="game-section" aria-labelledby="game-title">
           <div class="section-heading compact">
             <p class="eyebrow">While you wait</p>
-            <h2 id="game-title">Route the prompt.</h2>
+            <h2 id="game-title">Heal the AI pipeline.</h2>
             <p>
-              Pick the best route for each request before the timer runs out.
-              It is a tiny preview of how Tirix thinks about AI traffic.
+              Act like the Tirix launch operator. Choose the right response for
+              provider outages, document questions, cost pressure, drift, and
+              sensitive enterprise requests.
             </p>
           </div>
 
@@ -177,20 +255,34 @@
 
             <div class="prompt-card" id="prompt-card">
               <span id="prompt-type">Ready</span>
-              <p id="prompt-text">Press Start to route your first request.</p>
+              <p id="prompt-text">Press Start to protect the AI pipeline.</p>
             </div>
 
-            <div class="route-buttons" aria-label="Route options">
+            <div class="route-buttons operator-buttons" aria-label="Operator options">
               <button data-route="cost">Cost</button>
-              <button data-route="performance">Performance</button>
               <button data-route="rag">RAG</button>
               <button data-route="fallback">Fallback</button>
+              <button data-route="retrain">Retrain</button>
+              <button data-route="audit">Audit</button>
             </div>
 
             <div class="game-footer">
               <button id="start-game" class="primary-action" type="button">Start game</button>
-              <p id="game-message">Correct routes add 10 points. Fast streaks add bonus points.</p>
+              <p id="game-message">Correct operator moves add 10 points. Streaks add bonus points.</p>
             </div>
+          </div>
+        </section>
+
+        <section class="roadmap-section" aria-labelledby="roadmap-title">
+          <div class="section-heading">
+            <p class="eyebrow">Launch path</p>
+            <h2 id="roadmap-title">Built in public, released in stages.</h2>
+          </div>
+          <div class="roadmap-grid">
+            <article class="active"><span>Now</span><strong>Waitlist open</strong><p>Collecting early teams and feedback while the demo is live.</p></article>
+            <article><span>Next</span><strong>Private beta</strong><p>Invite users into the gateway, chat, documents, and workspace flows.</p></article>
+            <article><span>Then</span><strong>RAG + MLOps preview</strong><p>Expose drift reports, provider health, evals, and retraining controls.</p></article>
+            <article><span>Launch</span><strong>Public access</strong><p>Open Tirix with billing, BYOK, admin controls, and support workflows.</p></article>
           </div>
         </section>
 
@@ -209,6 +301,7 @@
               <input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required />
               <button type="submit">Join waitlist</button>
             </div>
+            <p class="privacy-note">No spam. Only launch and early access updates.</p>
             <p id="waitlist-message" role="status">We will only use this for Tirix launch updates.</p>
           </form>
         </section>
@@ -216,7 +309,10 @@
 
       <footer class="footer">
         <span>Tirix AI preview</span>
-        <a href="#top">Back to top</a>
+        <div class="footer-links">
+          <a href="https://www.linkedin.com/in/anuragstark/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="#top">Back to top</a>
+        </div>
       </footer>
     </div>
 
