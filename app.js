@@ -168,6 +168,7 @@ startButton.addEventListener("click", startGame);
 shareButton.addEventListener("click", async () => {
   const shareData = {
     title: "Tirix AI",
+    text: "Tirix AI is a self-healing enterprise AI platform with 28 data connectors, multi-provider LLM routing, and hybrid RAG.",
     url: shareUrl,
   };
 

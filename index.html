@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Tirix AI is a self-healing enterprise AI platform with multi-provider routing, hybrid RAG, drift detection, retraining, observability, and secure team controls."
+      content="Tirix AI is a self-healing enterprise AI platform with multi-provider routing, 28 data connectors, hybrid RAG, drift detection, retraining, observability, and secure team controls."
     />
     <meta name="theme-color" content="#080a0f" />
     <meta property="og:type" content="website" />
@@ -13,7 +13,7 @@
     <meta property="og:title" content="Tirix AI | Launch Preview" />
     <meta
       property="og:description"
-      content="A launch preview for Tirix AI: multi-provider LLM routing, enterprise RAG, drift detection, MLflow retraining, cost visibility, BYOK, and audit controls."
+      content="A launch preview for Tirix AI: 28 data connectors, multi-provider LLM routing, hybrid RAG, drift detection, MLflow retraining, cost visibility, BYOK, and audit controls."
     />
     <meta property="og:image" content="https://tirixai.com/assets/social-card.png?v=2" />
     <meta property="og:image:secure_url" content="https://tirixai.com/assets/social-card.png?v=2" />
@@ -22,13 +22,13 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Tirix AI self-healing AI platform preview" />
     <meta property="og:site_name" content="Tirix AI" />
-    <meta property="og:updated_time" content="2026-08-22T11:25:00+00:00" />
+    <meta property="og:updated_time" content="2026-08-26T13:30:00+00:00" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:url" content="https://tirixai.com/launch" />
     <meta name="twitter:title" content="Tirix AI | Launch Preview" />
     <meta
       name="twitter:description"
-      content="Tirix routes, retrieves, observes, and heals AI workflows for teams."
+      content="Tirix connects 28 data sources, routes LLMs, retrieves context, observes quality, and helps AI workflows heal."
     />
     <meta name="twitter:image" content="https://tirixai.com/assets/social-card.png?v=2" />
     <meta name="twitter:image:alt" content="Tirix AI self-healing AI platform preview" />
@@ -54,6 +54,7 @@
         <nav class="topnav" aria-label="Main navigation">
           <a href="#loop">System</a>
           <a href="#preview">Console</a>
+          <a href="#sources">Sources</a>
           <a href="#game">Play</a>
           <a href="#waitlist">Waitlist</a>
         </nav>
@@ -69,9 +70,9 @@
             <p class="eyebrow">Self-healing AI platform preparing for launch</p>
             <h1 id="hero-title">AI that routes, remembers, and <span>repairs itself.</span></h1>
             <p class="hero-text">
-              Tirix combines a multi-provider LLM gateway, hybrid RAG,
-              drift detection, MLflow retraining, usage intelligence, and
-              enterprise controls in one operating layer.
+              Tirix combines a multi-provider LLM gateway, 28-source connector
+              framework, hybrid RAG, drift detection, MLflow retraining, usage
+              intelligence, and enterprise controls in one operating layer.
             </p>
             <div class="hero-actions">
               <a class="primary-action" href="#loop">See the system <span aria-hidden="true">-></span></a>
@@ -82,7 +83,7 @@
           <aside class="launch-panel launch-console" aria-label="Tirix launch console">
             <div class="launch-header">
               <span>Launch console <em>Live preview</em></span>
-              <strong>78%</strong>
+              <strong>86%</strong>
             </div>
             <div class="progress-track" aria-hidden="true">
               <span></span>
@@ -90,12 +91,13 @@
             <ul class="launch-list">
               <li><span class="done"></span>LLM gateway online</li>
               <li><span class="done"></span>Hybrid RAG pipeline built</li>
-              <li><span class="active"></span>MLOps dashboard polish</li>
+              <li><span class="done"></span>28-source connector framework</li>
+              <li><span class="active"></span>Production verification</li>
               <li><span></span>Public beta access</li>
             </ul>
             <div class="console-readouts">
-              <div><span>Drift score</span><strong>0.12</strong></div>
-              <div><span>Retrain at</span><strong>0.30</strong></div>
+              <div><span>Sources</span><strong>28 available</strong></div>
+              <div><span>RAG</span><strong>Hybrid + HyDE</strong></div>
               <div><span>Gateway</span><strong>Failover ready</strong></div>
             </div>
           </aside>
@@ -113,15 +115,15 @@
             <span class="metric-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="m12 2 8 4.5v9L12 20l-8-4.5v-9L12 2Z"/><path d="M4 6.5 12 11l8-4.5M12 11v9"/></svg>
             </span>
-            <strong>Hybrid</strong>
-            <span>Dense + sparse RAG</span>
+            <strong>28</strong>
+            <span>Connected sources</span>
           </div>
           <div>
             <span class="metric-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3.2-6.9"/><path d="M21 3v6h-6M12 7v5l4 2"/></svg>
             </span>
-            <strong>6h</strong>
-            <span>Drift check cycle</span>
+            <strong>Hybrid</strong>
+            <span>Dense + sparse RAG</span>
           </div>
           <div>
             <span class="metric-icon" aria-hidden="true">
@@ -138,9 +140,10 @@
               <p class="eyebrow">The self-healing loop</p>
               <h2 id="loop-title">Tirix keeps the AI <span>pipeline healthy.</span></h2>
               <p>
-                Documents, models, provider health, cost, and quality signals all
-                feed one loop: retrieve the right context, route to the right
-                model, observe behavior, detect drift, and trigger retraining.
+                Connected sources, documents, models, provider health, cost,
+                and quality signals all feed one loop: sync knowledge, retrieve
+                the right context, route to the right model, observe behavior,
+                detect drift, and trigger retraining.
               </p>
             </div>
             <div class="loop-orbit" aria-hidden="true">
@@ -155,14 +158,14 @@
             <article>
               <span>01</span>
               <div class="step-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M12 18v-7M9 14l3-3 3 3"/></svg></div>
-              <h3>Ingest knowledge</h3>
-              <p>Upload PDFs, docs, and notes. Tirix extracts, chunks, embeds, and indexes them for workspace-scoped retrieval.</p>
+              <h3>Sync knowledge</h3>
+              <p>Connect apps, storage, tickets, code, databases, websites, PDFs, docs, and notes into workspace-scoped retrieval.</p>
             </article>
             <article>
               <span>02</span>
               <div class="step-icon blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m21 21-4.3-4.3M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"/></svg></div>
               <h3>Retrieve context</h3>
-              <p>Hybrid dense and sparse search pulls the most relevant evidence before the model answers.</p>
+              <p>Hybrid dense and sparse search, HyDE, token packing, and fallback retrieval pull stronger evidence before the model answers.</p>
             </article>
             <article>
               <span>03</span>
@@ -174,7 +177,7 @@
               <span>04</span>
               <div class="step-icon cyan" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-7 4 14 2-7h6"/></svg></div>
               <h3>Observe quality</h3>
-              <p>Latency, token spend, provider health, satisfaction, and hallucination flags become live operating signals.</p>
+              <p>Latency, token spend, provider health, RAG cache hits, fallback events, and hallucination flags become live operating signals.</p>
             </article>
             <article>
               <span>05</span>
@@ -203,8 +206,8 @@
               <div class="feature-icon amber" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></svg>
               </div>
-              <h3>Enterprise RAG</h3>
-              <p>Workspace-scoped document Q&A with chunking, embeddings, source recall, notes, and retrieval-aware answers.</p>
+              <h3>Connector-powered RAG</h3>
+              <p>28-source ingestion framework with encrypted credentials, sync status, source metadata, cleanup, and plan-gated access.</p>
             </article>
             <article class="feature-card">
               <div class="feature-icon green" aria-hidden="true">
@@ -228,7 +231,7 @@
               <button class="selected">MLOps</button>
               <button>Gateway</button>
               <button>RAG</button>
-              <button>Documents</button>
+              <button>Sources</button>
               <button>Audit</button>
             </div>
             <div class="preview-main">
@@ -237,18 +240,18 @@
                   <p>System health</p>
                   <strong>Self-healing loop armed <span aria-hidden="true">ok</span></strong>
                 </div>
-                <span><span aria-hidden="true">></span> Launch preview</span>
+                <span><span aria-hidden="true">></span> Source-aware preview</span>
               </div>
               <div class="provider-row">
-                <span>Drift 0.12</span>
-                <span>Retrain 0.30</span>
+                <span>28 sources ready</span>
+                <span>HyDE gated by plan</span>
                 <span>Fallback ready</span>
-                <span>RAG indexed</span>
+                <span>RAG metrics live</span>
               </div>
               <div class="console-table" aria-label="Operating signals">
-                <div><span>Provider health</span><strong>9 active routes</strong></div>
-                <div><span>Cost control</span><strong>$0.00018 avg</strong></div>
-                <div><span>Quality monitor</span><strong>Hallucination flags tracked</strong></div>
+                <div><span>Connected sources</span><strong>Plan-gated by type and limit</strong></div>
+                <div><span>Retrieval engine</span><strong>Dense + sparse + RRF merge</strong></div>
+                <div><span>Quality monitor</span><strong>HyDE, cache, fallback, and drift tracked</strong></div>
               </div>
               <div class="health-board" aria-label="System health details">
                 <div class="health-score">
@@ -263,8 +266,8 @@
                     <i></i>
                   </div>
                   <div>
-                    <span>Retrieval quality</span>
-                    <strong>92%</strong>
+                    <span>RAG cache</span>
+                    <strong>Redis</strong>
                     <i></i>
                   </div>
                   <div>
@@ -280,11 +283,50 @@
                 </div>
                 <div class="health-timeline">
                   <span><i></i> Drift scan completed</span>
-                  <span><i></i> Fallback route verified</span>
-                  <span><i></i> RAG index synced</span>
+                  <span><i></i> Source sync verified</span>
+                  <span><i></i> PG fallback armed</span>
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        <section id="sources" class="sources-section" aria-labelledby="sources-title">
+          <div class="section-heading center-heading">
+            <p class="eyebrow">Connected sources</p>
+            <h2 id="sources-title">Connect your company <span>knowledge to AI.</span></h2>
+            <p>
+              Tirix syncs documents, tickets, code, CRM data, cloud storage,
+              databases, and team conversations into one source-aware RAG
+              pipeline.
+            </p>
+          </div>
+
+          <div class="sources-grid" aria-label="Tirix connector categories">
+            <article>
+              <span>Core knowledge</span>
+              <strong>Web, Drive, Notion, OneDrive, SharePoint</strong>
+            </article>
+            <article>
+              <span>Team communication</span>
+              <strong>Slack, Gmail, Outlook, Confluence, Teams</strong>
+            </article>
+            <article>
+              <span>Dev and project work</span>
+              <strong>GitHub, GitLab, Jira, Linear, Figma</strong>
+            </article>
+            <article>
+              <span>Cloud storage</span>
+              <strong>Dropbox, Box, AWS S3, Google Cloud Storage</strong>
+            </article>
+            <article>
+              <span>Business systems</span>
+              <strong>Salesforce, HubSpot, Intercom, Zendesk</strong>
+            </article>
+            <article>
+              <span>Data and public knowledge</span>
+              <strong>RSS, YouTube, Wikipedia, Airtable, PostgreSQL, MySQL, Snowflake</strong>
+            </article>
           </div>
         </section>
 
@@ -351,7 +393,7 @@
           <div class="roadmap-grid">
             <article class="active"><span>Now</span><strong>Waitlist open</strong><p>Collecting early teams and feedback while the demo is live.</p></article>
             <article><span>Next</span><strong>Private beta</strong><p>Invite users into the gateway, chat, documents, and workspace flows.</p></article>
-            <article><span>Then</span><strong>RAG + MLOps console</strong><p>Expose drift reports, provider health, evals, and retraining controls.</p></article>
+            <article><span>Then</span><strong>Connector validation</strong><p>Verify real OAuth tokens, sync behavior, cleanup, and source-level controls across the connector set.</p></article>
             <article><span>Launch</span><strong>Public access</strong><p>Open Tirix with billing, BYOK, admin controls, and support workflows.</p></article>
           </div>
         </section>
